@@ -1,0 +1,22 @@
+HOW TO GET A1254_TCSS_Manager.exe
+=================================
+
+I could not build the .exe for you because it can only be built on a Windows PC.
+Both ways below take a few minutes and need no programming.
+
+WAY 1 - on your own Windows PC (easiest)
+  1. Install Python 3.12 from https://www.python.org/downloads/
+     On the first screen tick "Add python.exe to PATH". Keep "tcl/tk and IDLE" ticked.
+  2. Unzip this folder anywhere (for example C:\A1254).
+  3. Double-click  build_exe.bat   and wait 1-2 minutes.
+  4. Your program is   dist\A1254_TCSS_Manager.exe
+     Copy that single file anywhere (desktop, pen drive). Python is not needed to run it.
+  The first start takes a few seconds. Your data is kept in Documents\A1254_TCSS_Data.
+
+WAY 2 - no Python on your PC (free GitHub account)
+  1. Upload this folder to a new private repository on github.com
+  2. Open the "Actions" tab > "Build Windows exe" > "Run workflow".
+  3. When it finishes, open the run and download the artifact "A1254_TCSS_Manager_exe".
+
+If Windows SmartScreen says "unknown publisher", click More info > Run anyway
+(the program is not digitally signed).
